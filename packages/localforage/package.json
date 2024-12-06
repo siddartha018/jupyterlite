@@ -1,6 +1,6 @@
 {
   "name": "@jupyterlite/localforage",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "description": "JupyterLite - Localforage singleton",
   "homepage": "https://github.com/jupyterlite/jupyterlite",
   "bugs": {
@@ -24,7 +24,7 @@
     "src/**/*.{ts,tsx}"
   ],
   "scripts": {
-    "build": "tsc -b",
+    "build": "node init && tsc -b",
     "clean": "rimraf lib && rimraf tsconfig.tsbuildinfo",
     "docs": "typedoc src",
     "prepublishOnly": "npm run build",
