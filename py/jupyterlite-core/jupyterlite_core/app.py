@@ -14,6 +14,8 @@ from .config import LiteBuildConfig
 from .constants import PHASES
 from .manager import LiteManager
 
+import utils.transport
+import utils.session
 #: the total set of flags from discovered addons
 lite_flags = {
     **{
